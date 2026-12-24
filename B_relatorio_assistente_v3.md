@@ -9,6 +9,67 @@
 
 ---
 
+## 10. Tabela Obrigatória de Deltas `v2 → v3` (Falhas `N01–N16` e 31 Achados Parciais)
+
+### 10.1. As 16 Falhas Transversais e Regressões (`N01` a `N16`)
+
+| ID | Gatilho na `audit_v2` | Alteração Realizada na `v3` (ou Motivo de Permanecer em Aberto) | Fonte / Porta |
+| :---: | :--- | :--- | :--- |
+| **`N01`** | `Gatilho: audit_v2 N01` (temporalidade dos achados do TCU revertida) | Todos os achados do `AC-1621-24/26-P` foram ancorados temporalmente (reunião **12/09/2025**, §`2.1.1`) como *"observado pelo TCU; permanência em dez./2026 a confirmar"*, sem afirmar vencimento dos 180 dias sem data de ciência. | `F08` · **`G6`** |
+| **`N02`** | `Gatilho: audit_v2 N02` (etiqueta documental em implementação inferida) | Reescrita a matriz **§4.1 célula a célula**, separando `[Norma]`, `[Observado TCU]`, `[Contrato histórico/TIC]`, `[Público]` e `[Hipótese]`. | `F04, F05, F15` · **`G3, G5, G6`** |
+| **`N03`** | `Gatilho: audit_v2 N03` (readmissão confundida com reintegração) | Separados **`S-2299`** (desligamento), **`S-2200`** (nova admissão/readmissão) e **`S-2298`** (reintegração) em §1, §3/E1, §4.1/E1, §5, §6.3 e `FP-01c`. Duplicação TCU restrita ao desligamento. | `F08, F20` · **`G6`** |
+| **`N04`** | `Gatilho: audit_v2 N04` (sentido invertido de retornos históricos) | Quebrado em **3 setas independentes** em §4.2.A e §5: `7.1.8.17` (`Caixa → Dataprev/SEPRT`, dias úteis), `7.1.8.18` (`contratante → Caixa`, diariamente) e `7.1.8.19` (`contratante → Caixa`, seta separada). | `F04` (p. 11) · **`G5`** |
+| **`N05`** | `Gatilho: audit_v2 N05` (prazos/classificações aplicados ao estado errado) | Separados em §4.2.B, §6.1 e §7.1: exigência, notificação (comunicação!), defesa (**30d, `art. 24`**), indeferimento, suspensão (`art. 22`), cancelamento (`art. 23`), recurso (**120d, `art. 27`**), novo recurso (**30d, `art. 28, § 2º`**), contagem (`art. 30`), elegibilidade (`art. 35`) e janela formal (**7–120d, `art. 41`**). | `F02, F15` · **`G10`** |
+| **`N06`** | `Gatilho: audit_v2 N06` (devolução após crédito e prazos confundidos) | Refeito o fluxo de relógios em **§4.2.A e §6.2**: devolução apenas no ramo *não recebido* (67 dias da disponibilização, `art. 21`; 1º decêndio, `art. 65, §§ 1º e 3º`), separados de liquidação, `art. 12, I e § ún.`, reemissão em 2 anos (`art. 21, § 2º`), `art. 29` e confronto com FAQ Caixa. | `F01, F15` · **`G5`** |
+| **`N07`** | `Gatilho: audit_v2 N07` (contingência bancária achatada) | Ordenada segundo o **`art. 20`** da `Res. 957` em §4.2.A e §6.1 (conta informada → pesquisa/conta digital → outras formas quando impossível creditar), retirando TED como alternativa geral. | `F01, F04, F15` · **`G5`** |
+| **`N08`** | `Gatilho: audit_v2 N08` (ARTEs com atribuições de outros setores) | Desdobradas em linhas próprias em §5 e §7.1: Setores de Benefícios (**`arts. 28 e 36`**), ARTEs (**`art. 37, XI`**, sem replicar credenciamento), autoridade SRTE (**`art. 38`**) e SINE. | `F17` · **`G10`** |
+| **`N09`** | `Gatilho: audit_v2 N09` (sequência de juntada invertida) | Corrigido em §4.2.B e `FP-05b`: **obrigação de protocolar antes de permitir a juntada completa**; limites **500 caracteres / até 10 arquivos de 1 MB (10 MB total)** (`apêndice C figs. 11–12`, `9.2.2`), contrastado com a ficha `F02`. | `F02, F08` · **`G10`** |
+| **`N10`** | `Gatilho: audit_v2 N10` (canal publicado convertido em ligação obrigatória) | Substituído por **`"opções publicadas"`** em §3/E8, §4.1/E8 e §5; orientação institucional separada de locução/*handoff* executado. | `F01–F03, F12, F14` · **`G1, G9`** |
+| **`N11`** | `Gatilho: audit_v2 N11` (SAC sem distinguir modalidade e objeto do prazo) | Adicionado quadro específico em §7.1 para **`Dec. 13.135/2026`** (`art. 13` eletrônicos; `art. 14, § 1º` 8h–20h/7d; `art. 15` 20s/300s telefônico; `arts. 18–19` protocolo/histórico/gravações; `art. 21` 7 dias corridos), condicionado aos `arts. 1º e 3º`. | `F12, F14` · **`G9`** |
+| **`N12`** | `Gatilho: audit_v2 N12` (bloqueio preventivo atribuído ao MTE na execução) | Corrigido em §4.2.A e §6.1: **Caixa executa** e reporta motivo/parcelas; **contratante (MTE)** solicita não bloquear ou desbloquear (`PB 11/2021, 7.1.23.1–3`). | `F04, F19` · **`G5`** |
+| **`N13`** | `Gatilho: audit_v2 N13` (negativa universal de painéis e `158` ausente) | Substituída em §8.2 por delimitação de busca até 23/12/2026 + linha própria da **Central `158`** (`item 9.2.6` do TCU) + ressalva de que **24%** é indicador de duração, não prova isolada de violação do `art. 49`. | `F04, F08, F22, F23` · **`G8`** |
+| **`N14`** | `Gatilho: audit_v2 N14` (LAI presumindo que `07/2026` repete `11/2021`) | Reescrita §9 (`G1–G10`) com princípio explícito de pedir *"o instrumento vigente e o que de fato existir"* (ou resposta oficial de inexistência). | `F04, F19` · **`G3–G5, G8`** |
+| **`N15`** | `Gatilho: audit_v2 N15` (janela de transição `06/04–15/04/2026` omitida) | Registrada em §1 e §7.2 a vigência original do `11/2021` (**`05/04/2021–05/04/2026`**) e a **janela documental aparente de `06/04 a 15/04/2026`** antes do `07/2026` (`16/04/2026`). | `F04, F18, F19` · **`G4`** |
+| **`N16`** | `Gatilho: audit_v2 N16` (fontes de localização vs. íntegra) | Reescrita **§11** conforme §4 da `audit_v2`: separando fontes diretas lidas, páginas dinâmicas/indexadas (**`AC-1621-24/26-P`**), **anexos referenciados sem íntegra localizada** (`F04`, `F19`), `F11`/`F14`/`F21` e `Res. 957` original vs. alterações. | `F01–F23` · **`G4–G6`** |
+
+### 10.2. Os 31 Achados Classificados como **Parciais** na `audit_v2`
+
+| Achado | Gatilho na `audit_v2` | Alteração Realizada na `v3` (ou Motivo de Permanecer em Aberto) | Fonte / Porta |
+| :---: | :--- | :--- | :--- |
+| **6** | `Gatilho: audit_v2 Achado 6` (`N01, N02, N16`) | Trilha de consulta registrada (§2 e §11); matriz §4.1 desagregada célula a célula. | `F04, F07, F08` · `G3, G5, G6` |
+| **13** | `Gatilho: audit_v2 Achado 13` (validação audível presumida) | E4 (§3 e §4.1) reescrita sem presumir coleta/validação universal; separados identificação, prova e autenticação. | `F10` · `G1–G2` |
+| **21** | `Gatilho: audit_v2 Achado 21` (protocolo FCR e desfecho encaminhamento) | §8.2 inclui **encaminhamento correto** como desfecho próprio e protocolo FCR (coorte, denominador, horizonte, confirmação). | — · `G8` |
+| **22** | `Gatilho: audit_v2 Achado 22` (`N10`: nova ligação obrigatória) | Substituído por **opções publicadas** em §3/E8, §4.1/E8 e §5; prazos e canais alternativos remetidos a `G9`. | `F01, F12, F14` · `G9` |
+| **24** | `Gatilho: audit_v2 Achado 24` (artefatos sem âncoras/separação) | §6.3 separa artefatos públicos localizáveis, a observar em teste e internos; amostras datadas pendentes. | `F02, F08, F16` · `G10` |
+| **25** | `Gatilho: audit_v2 Achado 25` (`N04`: sentido dos retornos) | Setas corrigidas (`7.1.8.17` vs. `7.1.8.18–19`) em §4.2.A e §5; vínculo envio→publicação em `G5`. | `F04, F15` · `G5` |
+| **26** | `Gatilho: audit_v2 Achado 26` (`N02–N04`: cadeia documental em bloco) | Etiquetas separadas célula a célula em §4.1/E1 e §4.2.A; chaves/interfaces vigentes pendentes em `G5–G6`. | `F04, F05, F15` · `G5–G6` |
+| **27** | `Gatilho: audit_v2 Achado 27` (`SIRCA` como destinatário) | `SIRCA` reposicionado como **meio** histórico (`7.1.22`) em §5; sucessor, tipologias e SLA em `G5`. | `F04` · `G5` |
+| **28** | `Gatilho: audit_v2 Achado 28` (`N08`: ARTEs com bloco único) | Separadas SRTEs/GRTEs (`arts. 28, 36`), ARTEs (`art. 37, XI`), SRTE (`art. 38`) e SINE em §5. | `F17` · `G10` |
+| **32** | `Gatilho: audit_v2 Achado 32` (`N15`: vigência e transição `11/2021`) | Incluída vigência **`05/04/2021–05/04/2026`**, janela **`06/04–15/04/2026`** e data de corte em §7.2. | `F04, F18, F19` · `G4` |
+| **33** | `Gatilho: audit_v2 Achado 33` (renegociação/supressão `20/2024`) | §7.2 registra que `CAT02`/2h é limiar de glosa (≠ prazo ao cidadão) e menciona renegociação/supressão do cadastro `2024`. | `F05` · `G6` |
+| **35** | `Gatilho: audit_v2 Achado 35` (`N05–N07`: estados misturados) | §6.1 separa exigência, notificação, defesa, indeferimento, suspensão, cancelamento, rejeição, bloqueio e devolução. | `F01, F04, F15` · `G5, G10` |
+| **37** | `Gatilho: audit_v2 Achado 37` (`N07`: ordem `art. 20`) | Contingência reordenada conforme `art. 20` da `Res. 957` em §4.2.A e §6.1. | `F01, F04, F15` · `G5` |
+| **38** | `Gatilho: audit_v2 Achado 38` (`N03, N05`: readmissão/arts.) | Readmissão (`S-2200`) separada de reintegração (`S-2298`); `arts. 22, 23, 37, 41` aplicados em suas funções. | `F15, F20` · `G6, G10` |
+| **39** | `Gatilho: audit_v2 Achado 39` (tipologia judicial sem donos) | §6.1 distingue concessão (`art. 7º`), sucessores (`art. 34`) e bloqueio/controvérsia; fluxo detalhado de cumprimento em `G10`. | `F07, F15` · `G10` |
+| **41** | `Gatilho: audit_v2 Achado 41` (`N05`: `arts. 22–24` e `35, 41`) | §7.1 corrige `arts. 22` (suspensão), `23` (cancelamento), `24` (defesa 30d), `35` (elegibilidade formal) e `41` (janela 7–120d). | `F15` · `G10` |
+| **43** | `Gatilho: audit_v2 Achado 43` (dispositivos `Dec. 12.764`) | §1, §4.1/E1, §5 e §7.1 citam **Anexo I, `arts. 24 e 25`** (Departamento de Gestão de Benefícios). | `F17` · — |
+| **46** | `Gatilho: audit_v2 Achado 46` (`Dec. 10.046` por operação) | §7.1 mantém ressalva `ADI 6.649/ADPF 695`; aplicabilidade e instrumento por entidade/operação em **`G7`**. | `F13, F21` · `G7` |
+| **50** | `Gatilho: audit_v2 Achado 50` (matriz bancário vs. administrativo) | §7.1 separa escopo da `LC 105/2001` e remete matriz `dado × canal × titular/procurador` a **`G2/G7`**. | `F13` · `G2, G7` |
+| **51** | `Gatilho: audit_v2 Achado 51` (`art. 10-A` incorreto) | Corrigido em §7.1 (`arts. 4º, 5º e 7º`; removido `10-A` como fonte de prazo). Confronto de fichas em `G9–G10`. | `F02, F10, F22` · `G9–G10` |
+| **52** | `Gatilho: audit_v2 Achado 52` (`N01, N16`: TCU em presente) | §7.3/§8.1 marcam estado como observado pelo TCU e código `AC-1621-24/26-P`; monitoramento em `G6/G10`. | `F07, F08` · `G6, G10` |
+| **53** | `Gatilho: audit_v2 Achado 53` (`N01–N03`: `FP-01c/d`) | `FP-01c` corrigido (`S-2200` vs. `S-2298`) e `FP-01d` sem atribuição causal exclusiva à Caixa sem prova. | `F08, F20` · `G5–G6` |
+| **54** | `Gatilho: audit_v2 Achado 54` (`FP-07a` sem data de observação) | `FP-07a` ancorado no `AC-1621-24/26-P` (12/09/2025, permanência a confirmar); reapresentação no recurso/saneamento incluída em `G7`. | `F08, F10` · `G6–G7` |
+| **55** | `Gatilho: audit_v2 Achado 55` (`N05, N07–N08`: rito pós-encaminhamento) | §4.2.B e §6.1 detalham defesa (30d), novo recurso (`art. 28, § 2º`), unidade competente e `art. 29`. | `F02, F15, F17` · `G10` |
+| **56** | `Gatilho: audit_v2 Achado 56` (`N01, N09`: ordem de juntada) | `FP-05b` corrigido: protocolar **antes** de juntar tudo; limites `10 arquivos / 1 MB / 10 MB`; estado atual em `G10`. | `F02, F08` · `G10` |
+| **57** | `Gatilho: audit_v2 Achado 57` (`N06`: seta devolução e FAQ) | §6.2 separa liquidação vs. devolução (67d), `art. 12`, `art. 21, § 2º` e confronto literal com FAQ Caixa (`G5`). | `F01, F15` · `G5` |
+| **58** | `Gatilho: audit_v2 Achado 58` (`N04`: entradas/saídas/erros) | §4.2.A separa as 3 direções históricas e remete validação completa de aceites/erros/reflexo na URA a `G5`. | `F04, F05, F15` · `G5` |
+| **59** | `Gatilho: audit_v2 Achado 59` (`N02`: dono/mudança/incidentes) | §4.1/E3–E5 explicita como pendentes dono, versionamento, mudança e incidentes da locução (`G3/G8`); `9.2.4–9.2.8` mantidos como recomendações ao MTE. | `F04, F05, F08` · `G3, G8` |
+| **60** | `Gatilho: audit_v2 Achado 60` (`N13`: negativa universal + `158`) | §8.2 delimita busca, separa linha da Central `158` (`9.2.6`) e ressalva os 24% >30d. | `F04, F08, F23` · `G8` |
+| **62** | `Gatilho: audit_v2 Achado 62` (`G2`: acessibilidade no handoff) | `G2` exige evidência combinada de prompt, tela mascarada, justificativa e opções acessíveis no *handoff*. | `F12, F13` · `G2` |
+| **63** | `Gatilho: audit_v2 Achado 63` (`N14`: LAI presumindo `07/2026 = 11/2021`) | §9 reescrita com princípio não presuntivo (`G3–G5, G8`), incluindo incidentes, sucessor do `SIRCA` e fiscalização. | `F04–F06, F08, F19` · `G3–G5, G8` |
+
+---
+
 ## 1. Resumo Executivo e Contexto Institucional
 
 O telefone **`0800 726 0207` (Atendimento CAIXA Cidadão)** **não concentra todo o ciclo de vida do Seguro-Desemprego**. A Caixa o associa à orientação e consulta de parcelas e pagamentos `[EVIDÊNCIA DOCUMENTAL PRIMÁRIA — F01]`, enquanto requerimento, acompanhamento administrativo, contestação e recurso tramitam pelos canais do **Ministério do Trabalho e Emprego (MTE)** e rede associada (**Carteira de Trabalho Digital**, **Portal Emprega Brasil**, **Central Alô Trabalho 158**, **SINE**, **SRTEs/GRTEs/ARTEs**) `[EVIDÊNCIA DOCUMENTAL PRIMÁRIA — F02, F03, F17]`.
@@ -274,67 +335,6 @@ Na busca documental realizada até **23/12/2026** (portais Caixa, MTE, Gov.br, P
 | **`G8`** | Métricas, recontato, ciclo e `158` (`LAC-03`) | LAI (Caixa/MTE) | Relatórios vigentes (12 meses, se existentes) + série separada do `158`, dicionário, denominadores, amostra de *failure demand* e *ping-pong*. |
 | **`G9`** | SAC, Ouvidoria e transferência (`LAC-12`) | LAI / Consulta normativa | Matriz `canal × demanda × dispositivo (Dec. 13.135 / Res. 4.860) × prazo × protocolo`, histórico/gravações e tempos telefônicos. |
 | **`G10`** | Evidências do cidadão e rito MTE (`LAC-09`) | Coleta pública / teste em ambiente autorizado / LAI | Capturas datadas (requerimento, notificação, recurso, anexos, decisão, judicial), conferência dos 500 caracteres / 1 MB / 10 arquivos / ordem de juntada. |
-
----
-
-## 10. Tabela Obrigatória de Deltas `v2 → v3` (Falhas `N01–N16` e 31 Achados Parciais)
-
-### 10.1. As 16 Falhas Transversais e Regressões (`N01` a `N16`)
-
-| ID | Gatilho na `audit_v2` | Alteração Realizada na `v3` (ou Motivo de Permanecer em Aberto) | Fonte / Porta |
-| :---: | :--- | :--- | :--- |
-| **`N01`** | `Gatilho: audit_v2 N01` (temporalidade dos achados do TCU revertida) | Todos os achados do `AC-1621-24/26-P` foram ancorados temporalmente (reunião **12/09/2025**, §`2.1.1`) como *"observado pelo TCU; permanência em dez./2026 a confirmar"*, sem afirmar vencimento dos 180 dias sem data de ciência. | `F08` · **`G6`** |
-| **`N02`** | `Gatilho: audit_v2 N02` (etiqueta documental em implementação inferida) | Reescrita a matriz **§4.1 célula a célula**, separando `[Norma]`, `[Observado TCU]`, `[Contrato histórico/TIC]`, `[Público]` e `[Hipótese]`. | `F04, F05, F15` · **`G3, G5, G6`** |
-| **`N03`** | `Gatilho: audit_v2 N03` (readmissão confundida com reintegração) | Separados **`S-2299`** (desligamento), **`S-2200`** (nova admissão/readmissão) e **`S-2298`** (reintegração) em §1, §3/E1, §4.1/E1, §5, §6.3 e `FP-01c`. Duplicação TCU restrita ao desligamento. | `F08, F20` · **`G6`** |
-| **`N04`** | `Gatilho: audit_v2 N04` (sentido invertido de retornos históricos) | Quebrado em **3 setas independentes** em §4.2.A e §5: `7.1.8.17` (`Caixa → Dataprev/SEPRT`, dias úteis), `7.1.8.18` (`contratante → Caixa`, diariamente) e `7.1.8.19` (`contratante → Caixa`, seta separada). | `F04` (p. 11) · **`G5`** |
-| **`N05`** | `Gatilho: audit_v2 N05` (prazos/classificações aplicados ao estado errado) | Separados em §4.2.B, §6.1 e §7.1: exigência, notificação (comunicação!), defesa (**30d, `art. 24`**), indeferimento, suspensão (`art. 22`), cancelamento (`art. 23`), recurso (**120d, `art. 27`**), novo recurso (**30d, `art. 28, § 2º`**), contagem (`art. 30`), elegibilidade (`art. 35`) e janela formal (**7–120d, `art. 41`**). | `F02, F15` · **`G10`** |
-| **`N06`** | `Gatilho: audit_v2 N06` (devolução após crédito e prazos confundidos) | Refeito o fluxo de relógios em **§4.2.A e §6.2**: devolução apenas no ramo *não recebido* (67 dias da disponibilização, `art. 21`; 1º decêndio, `art. 65, §§ 1º e 3º`), separados de liquidação, `art. 12, I e § ún.`, reemissão em 2 anos (`art. 21, § 2º`), `art. 29` e confronto com FAQ Caixa. | `F01, F15` · **`G5`** |
-| **`N07`** | `Gatilho: audit_v2 N07` (contingência bancária achatada) | Ordenada segundo o **`art. 20`** da `Res. 957` em §4.2.A e §6.1 (conta informada → pesquisa/conta digital → outras formas quando impossível creditar), retirando TED como alternativa geral. | `F01, F04, F15` · **`G5`** |
-| **`N08`** | `Gatilho: audit_v2 N08` (ARTEs com atribuições de outros setores) | Desdobradas em linhas próprias em §5 e §7.1: Setores de Benefícios (**`arts. 28 e 36`**), ARTEs (**`art. 37, XI`**, sem replicar credenciamento), autoridade SRTE (**`art. 38`**) e SINE. | `F17` · **`G10`** |
-| **`N09`** | `Gatilho: audit_v2 N09` (sequência de juntada invertida) | Corrigido em §4.2.B e `FP-05b`: **obrigação de protocolar antes de permitir a juntada completa**; limites **500 caracteres / até 10 arquivos de 1 MB (10 MB total)** (`apêndice C figs. 11–12`, `9.2.2`), contrastado com a ficha `F02`. | `F02, F08` · **`G10`** |
-| **`N10`** | `Gatilho: audit_v2 N10` (canal publicado convertido em ligação obrigatória) | Substituído por **`"opções publicadas"`** em §3/E8, §4.1/E8 e §5; orientação institucional separada de locução/*handoff* executado. | `F01–F03, F12, F14` · **`G1, G9`** |
-| **`N11`** | `Gatilho: audit_v2 N11` (SAC sem distinguir modalidade e objeto do prazo) | Adicionado quadro específico em §7.1 para **`Dec. 13.135/2026`** (`art. 13` eletrônicos; `art. 14, § 1º` 8h–20h/7d; `art. 15` 20s/300s telefônico; `arts. 18–19` protocolo/histórico/gravações; `art. 21` 7 dias corridos), condicionado aos `arts. 1º e 3º`. | `F12, F14` · **`G9`** |
-| **`N12`** | `Gatilho: audit_v2 N12` (bloqueio preventivo atribuído ao MTE na execução) | Corrigido em §4.2.A e §6.1: **Caixa executa** e reporta motivo/parcelas; **contratante (MTE)** solicita não bloquear ou desbloquear (`PB 11/2021, 7.1.23.1–3`). | `F04, F19` · **`G5`** |
-| **`N13`** | `Gatilho: audit_v2 N13` (negativa universal de painéis e `158` ausente) | Substituída em §8.2 por delimitação de busca até 23/12/2026 + linha própria da **Central `158`** (`item 9.2.6` do TCU) + ressalva de que **24%** é indicador de duração, não prova isolada de violação do `art. 49`. | `F04, F08, F22, F23` · **`G8`** |
-| **`N14`** | `Gatilho: audit_v2 N14` (LAI presumindo que `07/2026` repete `11/2021`) | Reescrita §9 (`G1–G10`) com princípio explícito de pedir *"o instrumento vigente e o que de fato existir"* (ou resposta oficial de inexistência). | `F04, F19` · **`G3–G5, G8`** |
-| **`N15`** | `Gatilho: audit_v2 N15` (janela de transição `06/04–15/04/2026` omitida) | Registrada em §1 e §7.2 a vigência original do `11/2021` (**`05/04/2021–05/04/2026`**) e a **janela documental aparente de `06/04 a 15/04/2026`** antes do `07/2026` (`16/04/2026`). | `F04, F18, F19` · **`G4`** |
-| **`N16`** | `Gatilho: audit_v2 N16` (fontes de localização vs. íntegra) | Reescrita **§11** conforme §4 da `audit_v2`: separando fontes diretas lidas, páginas dinâmicas/indexadas (**`AC-1621-24/26-P`**), **anexos referenciados sem íntegra localizada** (`F04`, `F19`), `F11`/`F14`/`F21` e `Res. 957` original vs. alterações. | `F01–F23` · **`G4–G6`** |
-
-### 10.2. Os 31 Achados Classificados como **Parciais** na `audit_v2`
-
-| Achado | Gatilho na `audit_v2` | Alteração Realizada na `v3` (ou Motivo de Permanecer em Aberto) | Fonte / Porta |
-| :---: | :--- | :--- | :--- |
-| **6** | `Gatilho: audit_v2 Achado 6` (`N01, N02, N16`) | Trilha de consulta registrada (§2 e §11); matriz §4.1 desagregada célula a célula. | `F04, F07, F08` · `G3, G5, G6` |
-| **13** | `Gatilho: audit_v2 Achado 13` (validação audível presumida) | E4 (§3 e §4.1) reescrita sem presumir coleta/validação universal; separados identificação, prova e autenticação. | `F10` · `G1–G2` |
-| **21** | `Gatilho: audit_v2 Achado 21` (protocolo FCR e desfecho encaminhamento) | §8.2 inclui **encaminhamento correto** como desfecho próprio e protocolo FCR (coorte, denominador, horizonte, confirmação). | — · `G8` |
-| **22** | `Gatilho: audit_v2 Achado 22` (`N10`: nova ligação obrigatória) | Substituído por **opções publicadas** em §3/E8, §4.1/E8 e §5; prazos e canais alternativos remetidos a `G9`. | `F01, F12, F14` · `G9` |
-| **24** | `Gatilho: audit_v2 Achado 24` (artefatos sem âncoras/separação) | §6.3 separa artefatos públicos localizáveis, a observar em teste e internos; amostras datadas pendentes. | `F02, F08, F16` · `G10` |
-| **25** | `Gatilho: audit_v2 Achado 25` (`N04`: sentido dos retornos) | Setas corrigidas (`7.1.8.17` vs. `7.1.8.18–19`) em §4.2.A e §5; vínculo envio→publicação em `G5`. | `F04, F15` · `G5` |
-| **26** | `Gatilho: audit_v2 Achado 26` (`N02–N04`: cadeia documental em bloco) | Etiquetas separadas célula a célula em §4.1/E1 e §4.2.A; chaves/interfaces vigentes pendentes em `G5–G6`. | `F04, F05, F15` · `G5–G6` |
-| **27** | `Gatilho: audit_v2 Achado 27` (`SIRCA` como destinatário) | `SIRCA` reposicionado como **meio** histórico (`7.1.22`) em §5; sucessor, tipologias e SLA em `G5`. | `F04` · `G5` |
-| **28** | `Gatilho: audit_v2 Achado 28` (`N08`: ARTEs com bloco único) | Separadas SRTEs/GRTEs (`arts. 28, 36`), ARTEs (`art. 37, XI`), SRTE (`art. 38`) e SINE em §5. | `F17` · `G10` |
-| **32** | `Gatilho: audit_v2 Achado 32` (`N15`: vigência e transição `11/2021`) | Incluída vigência **`05/04/2021–05/04/2026`**, janela **`06/04–15/04/2026`** e data de corte em §7.2. | `F04, F18, F19` · `G4` |
-| **33** | `Gatilho: audit_v2 Achado 33` (renegociação/supressão `20/2024`) | §7.2 registra que `CAT02`/2h é limiar de glosa (≠ prazo ao cidadão) e menciona renegociação/supressão do cadastro `2024`. | `F05` · `G6` |
-| **35** | `Gatilho: audit_v2 Achado 35` (`N05–N07`: estados misturados) | §6.1 separa exigência, notificação, defesa, indeferimento, suspensão, cancelamento, rejeição, bloqueio e devolução. | `F01, F04, F15` · `G5, G10` |
-| **37** | `Gatilho: audit_v2 Achado 37` (`N07`: ordem `art. 20`) | Contingência reordenada conforme `art. 20` da `Res. 957` em §4.2.A e §6.1. | `F01, F04, F15` · `G5` |
-| **38** | `Gatilho: audit_v2 Achado 38` (`N03, N05`: readmissão/arts.) | Readmissão (`S-2200`) separada de reintegração (`S-2298`); `arts. 22, 23, 37, 41` aplicados em suas funções. | `F15, F20` · `G6, G10` |
-| **39** | `Gatilho: audit_v2 Achado 39` (tipologia judicial sem donos) | §6.1 distingue concessão (`art. 7º`), sucessores (`art. 34`) e bloqueio/controvérsia; fluxo detalhado de cumprimento em `G10`. | `F07, F15` · `G10` |
-| **41** | `Gatilho: audit_v2 Achado 41` (`N05`: `arts. 22–24` e `35, 41`) | §7.1 corrige `arts. 22` (suspensão), `23` (cancelamento), `24` (defesa 30d), `35` (elegibilidade formal) e `41` (janela 7–120d). | `F15` · `G10` |
-| **43** | `Gatilho: audit_v2 Achado 43` (dispositivos `Dec. 12.764`) | §1, §4.1/E1, §5 e §7.1 citam **Anexo I, `arts. 24 e 25`** (Departamento de Gestão de Benefícios). | `F17` · — |
-| **46** | `Gatilho: audit_v2 Achado 46` (`Dec. 10.046` por operação) | §7.1 mantém ressalva `ADI 6.649/ADPF 695`; aplicabilidade e instrumento por entidade/operação em **`G7`**. | `F13, F21` · `G7` |
-| **50** | `Gatilho: audit_v2 Achado 50` (matriz bancário vs. administrativo) | §7.1 separa escopo da `LC 105/2001` e remete matriz `dado × canal × titular/procurador` a **`G2/G7`**. | `F13` · `G2, G7` |
-| **51** | `Gatilho: audit_v2 Achado 51` (`art. 10-A` incorreto) | Corrigido em §7.1 (`arts. 4º, 5º e 7º`; removido `10-A` como fonte de prazo). Confronto de fichas em `G9–G10`. | `F02, F10, F22` · `G9–G10` |
-| **52** | `Gatilho: audit_v2 Achado 52` (`N01, N16`: TCU em presente) | §7.3/§8.1 marcam estado como observado pelo TCU e código `AC-1621-24/26-P`; monitoramento em `G6/G10`. | `F07, F08` · `G6, G10` |
-| **53** | `Gatilho: audit_v2 Achado 53` (`N01–N03`: `FP-01c/d`) | `FP-01c` corrigido (`S-2200` vs. `S-2298`) e `FP-01d` sem atribuição causal exclusiva à Caixa sem prova. | `F08, F20` · `G5–G6` |
-| **54** | `Gatilho: audit_v2 Achado 54` (`FP-07a` sem data de observação) | `FP-07a` ancorado no `AC-1621-24/26-P` (12/09/2025, permanência a confirmar); reapresentação no recurso/saneamento incluída em `G7`. | `F08, F10` · `G6–G7` |
-| **55** | `Gatilho: audit_v2 Achado 55` (`N05, N07–N08`: rito pós-encaminhamento) | §4.2.B e §6.1 detalham defesa (30d), novo recurso (`art. 28, § 2º`), unidade competente e `art. 29`. | `F02, F15, F17` · `G10` |
-| **56** | `Gatilho: audit_v2 Achado 56` (`N01, N09`: ordem de juntada) | `FP-05b` corrigido: protocolar **antes** de juntar tudo; limites `10 arquivos / 1 MB / 10 MB`; estado atual em `G10`. | `F02, F08` · `G10` |
-| **57** | `Gatilho: audit_v2 Achado 57` (`N06`: seta devolução e FAQ) | §6.2 separa liquidação vs. devolução (67d), `art. 12`, `art. 21, § 2º` e confronto literal com FAQ Caixa (`G5`). | `F01, F15` · `G5` |
-| **58** | `Gatilho: audit_v2 Achado 58` (`N04`: entradas/saídas/erros) | §4.2.A separa as 3 direções históricas e remete validação completa de aceites/erros/reflexo na URA a `G5`. | `F04, F05, F15` · `G5` |
-| **59** | `Gatilho: audit_v2 Achado 59` (`N02`: dono/mudança/incidentes) | §4.1/E3–E5 explicita como pendentes dono, versionamento, mudança e incidentes da locução (`G3/G8`); `9.2.4–9.2.8` mantidos como recomendações ao MTE. | `F04, F05, F08` · `G3, G8` |
-| **60** | `Gatilho: audit_v2 Achado 60` (`N13`: negativa universal + `158`) | §8.2 delimita busca, separa linha da Central `158` (`9.2.6`) e ressalva os 24% >30d. | `F04, F08, F23` · `G8` |
-| **62** | `Gatilho: audit_v2 Achado 62` (`G2`: acessibilidade no handoff) | `G2` exige evidência combinada de prompt, tela mascarada, justificativa e opções acessíveis no *handoff*. | `F12, F13` · `G2` |
-| **63** | `Gatilho: audit_v2 Achado 63` (`N14`: LAI presumindo `07/2026 = 11/2021`) | §9 reescrita com princípio não presuntivo (`G3–G5, G8`), incluindo incidentes, sucessor do `SIRCA` e fiscalização. | `F04–F06, F08, F19` · `G3–G5, G8` |
 
 ---
 
