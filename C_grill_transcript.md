@@ -2,7 +2,7 @@
 
 - **Serviço analisado:** Atendimento ao Seguro-Desemprego pela URA da Caixa (`0800 726 0207` — Atendimento CAIXA Cidadão; recorte: trabalhador formal dispensado sem justa causa)
 - **Contexto usado:** `B_relatorio_assistente_v3.md`
-- **Total de rodadas:** 7 rodadas reais de pergunta e resposta
+- **Total de rodadas:** 8 rodadas reais de pergunta e resposta
 
 ---
 
@@ -145,4 +145,18 @@ Qual formato você decide usar em `D_diagrama_asis.md`?
 **Resposta (Usuário):**
 2
 
-*(Decisão registrada: dois diagramas Mermaid em `D_diagrama_asis.md` — um `flowchart LR` da jornada `E1–E8` com *fail points* e um `sequenceDiagram` dos *handoffs* entre Cidadão, URA, Caixa, MTE e Dataprev com as direções corrigidas da Trilha A. Sessão `/grill-me` encerrada com 7 rodadas.)*
+*(Decisão registrada: dois diagramas Mermaid em `D_diagrama_asis.md` — um `flowchart LR` da jornada `E1–E8` com *fail points* e um `sequenceDiagram` dos *handoffs* entre Cidadão, URA, Caixa, MTE e Dataprev com as direções corrigidas da Trilha A.)*
+
+---
+
+## Rodada 8 (final) — Camada de Processos de Suporte e Governança
+
+**Pergunta (Agente):**
+Para manter a consistência nominal total entre o Blueprint e este transcript, quais órgãos, normativos e contratos entram na camada **Processos de Suporte** do `C_blueprint_asis.md`?
+1. **Incluir o conjunto completo da `v3` na camada de Suporte:** **`CODEFAT`** e **`FAT`** (normatização e custeio), **`Dec. 12.764/2025`**, **`Contrato nº 20/2024` `MTE–Dataprev`**, **`Lei 14.534/2023`** (CPF), **`LGPD`** com **`DPO`** e **`ANPD`**, **`LC 105/2001`** (sigilo bancário), meio **`SIRCA`**, **`Res. CMN 4.860/2020`** (Ouvidoria), **`Dec. 13.135/2026`** (condicionado ao enquadramento) e **`TCU`** (controle externo fora da chamada ordinária).
+2. **Enxugar a camada de Suporte**, mantendo apenas `CODEFAT`, `FAT`, `Contrato nº 20/2024` e `SIRCA` (removendo `DPO`/`ANPD`, `Res. CMN 4.860/2020` e `Dec. 13.135/2026` do Blueprint).
+
+**Resposta (Usuário):**
+1
+
+*(Decisão registrada: conjunto completo da `v3` incluído na camada **Processos de Suporte** — `CODEFAT`, `FAT`, `Dec. 12.764/2025`, `Contrato nº 20/2024` `MTE–Dataprev`, `Lei 14.534/2023`, `LGPD` com `DPO` e `ANPD`, `LC 105/2001`, meio `SIRCA`, `Res. CMN 4.860/2020`, `Dec. 13.135/2026` e `TCU`. Sessão `/grill-me` encerrada com 8 rodadas reais.)*

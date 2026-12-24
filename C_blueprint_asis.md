@@ -11,6 +11,7 @@
   - **Rodada 5:** incluídas **Trilha A** (Pagamento, Retornos `7.1.8.17–19` em direções corrigidas e devolução ao `FAT`) e **Trilha B** (Defesa e Recurso Administrativo no `MTE`) como subseções acopladas ao Blueprint.
   - **Rodada 6:** todos os *fail points* (**`FP-01` a `FP-08`**) listados na matriz, separando **`[OBSERVADO TCU — permanência a confirmar]`** de **`[HIPÓTESE / PENDENTE G1–G10]`**.
   - **Rodada 7:** representação visual em **dois diagramas Mermaid** em [D_diagrama_asis.md](D_diagrama_asis.md) (`flowchart LR` + `sequenceDiagram`).
+  - **Rodada 8:** conjunto completo da `v3` incluído na camada **Processos de Suporte** (`CODEFAT`, `FAT`, `Dec. 12.764/2025`, `Contrato nº 20/2024` `MTE–Dataprev`, `Lei 14.534/2023`, `LGPD` com `DPO` e `ANPD`, `LC 105/2001`, meio `SIRCA`, `Res. CMN 4.860/2020`, `Dec. 13.135/2026` e `TCU`).
 
 ---
 
