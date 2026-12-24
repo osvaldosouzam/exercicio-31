@@ -70,6 +70,135 @@
 
 ---
 
+## 7. Quadro Normativo, Contratual, Regime de Dados e TCU
+
+### 7.1. Quadro Normativo e Incidência do `Decreto 13.135/2026` (`N11`)
+
+| Ato Normativo | Dispositivo e Aplicação Exata | Fonte |
+| :--- | :--- | :--- |
+| **Constituição / Lei 7.998/1990** | `CF art. 7º, II`; `Lei 7.998`: elegibilidade/suspensão/cancelamento (`arts. 3º, 7º, 8º`) e pagamento por bancos oficiais/postos credenciados (`art. 15`). | `F15` |
+| **Res. CODEFAT 957/2022** *(texto original; ver índice FAT)* | `arts. 7º, 34` (judicial/sucessores); `8º` (notificação/anuência); `12, I e § ún.` (emissão/intervalo); `20` (ordem de contingência); `21 e § 2º` (67 dias / reemissão 2 anos); `22` (suspensão); `23` (cancelamento); `24` (defesa 30d); `27 e § 4º` (recurso 120d); `28, § 2º` (novo recurso 30d); `29` (procedência); `30` (contagem); `35` (elegibilidade formal); `41` (janela 7–120d); `64, § 1º` (Caixa agente pagador); `65, §§ 1º e 3º` (DSD semanal/devolução); `66` (remuneração). *(`Res. 1.031/2025` versa sobre resgatado.)* | `F15` |
+| **Decreto 12.764/2025** | Regimental do MTE: Anexo I, **`arts. 24 e 25`** (Secretaria de Proteção ao Trabalhador e **Departamento de Gestão de Benefícios**, supervisão/execução e articulação com SINE). | `F17` |
+| **Portaria MTE 2.130/2026** | Regimento Interno das SRTEs (`02/12/2026`): **`arts. 28 e 36`** (Setores de Benefícios SRTE/GRTE); **`art. 37, XI`** (ARTEs: cadastrar/analisar recursos, sem replicar credenciamento); **`art. 38`** (autoridade SRTE). | `F17` |
+| **Lei 14.129/2021 / 14.534/2023 / Dec. 9.094/2017 / Dec. 8.373/2014** | Governo Digital (`art. 2º, II`; `art. 3º, IX–XIV` — inciso XIII veda nova prova de fato já comprovado); CPF suficiente (`14.534/2023`); simplificação (`9.094/2017`); eSocial (`8.373/2014`). | `F10` |
+| **Lei 13.460/2017** | **`arts. 4º, 5º e 7º`** (Carta de Serviços, etapas, canais, prazos estimados e andamento). *(`art. 10-A` trata de CPF, **não** de prazos de Carta de Serviços.)* | `F10` |
+| **Lei 9.784/1999** | **`art. 49`**: decisão em até **30 dias** após o fim da instrução, prorrogáveis por igual período com motivação expressa. | `F22` |
+| **Res. CMN 4.860/2020** | Ouvidorias bancárias: demandas não solucionadas pelos canais primários; prazo geral de até **10 dias úteis** (ressalvada prorrogação). | `F14` |
+| **LGPD / LC 105/2001 / Dec. 10.046/2019** | `LGPD`: papéis funcionais (`arts. 5º, 6º, 23–26, 37, 39, 41, 48`); `LC 105/2001, art. 1º` (operações financeiras vs. dados administrativos); `Dec. 10.046/2019` interpretado conforme `STF ADI 6.649 / ADPF 695` (finalidade, compatibilidade, necessidade, salvaguardas). **Matriz por operação e dado pendente em `G7`.** | `F13, F21` |
+
+#### Quadro de Incidência Condicional do `Decreto nº 13.135/2026` (DOU 13/10/2026; revoga `Dec. 11.034/2022` — `N11`)
+
+> **Condição prévia (`arts. 1º e 3º`):** as regras abaixo aplicam-se **apenas se e onde a demanda for enquadrada como relação de consumo / SAC**. Não se imputam automaticamente ao `0800 726 0207` (`G9`).
+
+| Dispositivo | Meio / Objeto | Regra Prevista (se enquadrado) |
+| :--- | :--- | :--- |
+| **`art. 13`** | Canais **eletrônicos** de comunicação | Limite de níveis dos canais eletrônicos *(não é limite automático da árvore DTMF sem checar `art. 3º`)*. |
+| **`art. 14, § 1º`** | Atendimento **humano** | Disponibilidade mínima das **8h às 20h, 7 dias por semana**. |
+| **`art. 15`** | Acesso humano **telefônico** | Tempos de **20 s** (≥80% das demandas atendidas) e **300 s** (restantes), nas condições do artigo. |
+| **`arts. 18–19`** | Registro e rastreabilidade | Histórico, protocolo e retenção de gravações. |
+| **`art. 21`** | Resposta à demanda **não urgente** | Prazo geral de **7 dias corridos** *(distinto de tempo de espera em linha)*. |
+
+### 7.2. Comparativo Contratual e Janela de Transição (`N15`)
+
+| Instrumento | Vigência / Corte Documental | Processo / Referência | Escopo Comprovado | Tarifas / Parâmetros | Pendência (`G4/G6`) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Contrato 11/2021** (União/ME → MTE – Caixa) + **8º Apost.** | **Histórico:** **`05/04/2021 a 05/04/2026`** *(extrato p. 6 do PDF `F04`)* | `PB 11/2021` (`7.1.8.17–21`, `7.1.22–23`, `18.9–18.13`) | Pagamentos; URA exclusivamente eletrônica (`7.1.8.20`); relatório mensal (`7.1.8.21`); `SIRCA` (`7.1.22`). | Agência `R$ 12,40`; Conta `R$ 1,88`; Canais eletr. `R$ 4,89`; TED `R$ 2,54`; Poupança digital `R$ 2,53`; **URA `R$ 0,53 → R$ 0,71`** (`F18`). | Ato de transição ME→MTE e cobertura da **janela `06/04–15/04/2026`**. |
+| **Janela documental aparente** | **`06/04/2026 a 15/04/2026`** | Entre `F04` (fim `05/04`) e `F19` (início `16/04`) | **Nenhuma prova de interrupção ou execução sem cobertura.** | — | Solicitar prorrogação/continuidade/base jurídica (`G4`). |
+| **Contrato 07/2026** (MTE – Caixa) | **Vigente:** **`16/04/2026 a 16/04/2031`** (`F19`) | Proc. `19965.202436/2025-28` | Operacionalização de pagamentos. Valor global estimado: `R$ 383.325.207,75`. | **Não confirmados** nos registros acessíveis. | Íntegra, TR, anexos, tabela, SLA, LGPD (`G4`). |
+| **Contrato 20/2024** (MTE – Dataprev) | **Vigente:** **`06/09/2024 a 06/09/2027`** (`F05`) | Proc. `19958.203556/2024-51` *(cadastro lista renegociação e supressão)* | Escopo amplo TIC (`SD Transacional` e `Base de Gestão`). | Parâmetros contratuais (`CAT02`, disponibilidade `98%`, limiar de `2 h` para glosa ≠ prazo ao cidadão). | Cotejo dos termos de renegociação/supressão e glosas (`G6`). |
+| **Contrato 6059/2021** (Caixa – Plansul) | **Amplo multissítio** (`2º` em 2022; `10º` em 2024; pista **19º aditivo 20/07/2026** — `F06`) | Pregão `130/5688-2021`; Proc. `5688.01.0416.0/2021` | Telesserviços gerais à Caixa. | Não comprova fila SD nem metas em dez./2026. | Lote/site, carteira SD, vigência e aditivo 19º (`G3–G4`). |
+
+---
+
+## 8. Fail Points, Evidências Quantitativas e Métricas (`N01`, `N03`, `N09`, `N13`)
+
+### 8.1. Catálogo Final de Fail Points
+
+* **`FP-01a` (Dupla entrada de desligamento — `N01, N03`):** `[Observado pelo TCU — reunião 12/09/2025, AC-1621-24/26-P, 2.1.1 e 9.1; permanência em dez./2026 a confirmar em G6]` empregador obrigado a informar desligamento (`S-2299`) no `eSocial` e no `Empregador Web`.
+* **`FP-01b` (Dependência do número do requerimento):** `[Observado pelo TCU — F08 Fig. 1; permanência a confirmar em G10]` trabalhador depende da chave emitida pelo empregador.
+* **`FP-01c` (Latência de eventos — `N03`):** `[Observado pelo TCU — permanência a confirmar em G6]` atraso no processamento de eventos (ex.: **nova admissão `S-2200`**, distinta de **reintegração `S-2298`** e **desligamento `S-2299`**).
+* **`FP-01d` (Status exibido vs. crédito):** `[Observado pelo TCU no digital; causalidade técnica não atribuída à Caixa sem prova — G5/G6]`.
+* **`FP-02` (Acessibilidade — canais separados):** `[Primária: existência F01, F09; Hipótese: equivalência funcional — G3]`.
+* **`FP-03` (Navegação URA):** `[HIPÓTESE ANALÍTICA / PONTO EM ABERTO — G1]`.
+* **`FP-04` (Identificação/prova/autenticação):** `[HIPÓTESE ANALÍTICA / PONTO EM ABERTO — G1/G2]`.
+* **`FP-05a` (Opacidade eventual da locução da URA):** `[HIPÓTESE ANALÍTICA / PONTO EM ABERTO — G1/G5]`.
+* **`FP-05b` (Fricções digitais do MTE — `N01, N09`):** `[Observado pelo TCU — AC-1621-24/26-P, seção 2, apêndice C figs. 11–12 e itens 9.2.1–3, 9.2.7; permanência em dez./2026 a confirmar em G10]` motivos agrupados, orientação insuficiente, fragmentação, **obrigação de protocolar antes de permitir a juntada completa**, **500 caracteres**, **até 10 arquivos de 1 MB (10 MB no total)** e demora de análise.
+* **`FP-06` (Fila/indisponibilidade humana — condicional):** `[HIPÓTESE ANALÍTICA / PONTO EM ABERTO — G1/G2/G3]`.
+* **`FP-07a` (*Once-only* — desligamento duplicado):** `[Observado pelo TCU — itens 2.1.1 e 9.1, determinação 180 dias; sem afirmar vencimento sem data de ciência — G6]`.
+* **`FP-07b` (Repetição de dados no telefone — condicional):** `[HIPÓTESE — causas concorrentes em G2]`.
+* **`FP-07c` (Espera em mudo / *hold* — condicional):** `[HIPÓTESE — G2]`.
+* **`FP-08` (Risco de *ping-pong*):** `[Primária: competências divididas F01–F03; Hipótese: circularidade e perda de contexto — G8]`.
+
+### 8.2. Evidências Quantitativas e Delimitação de Busca (`N13`)
+
+Na busca documental realizada até **23/12/2026** (portais Caixa, MTE, Gov.br, PDET, TCU e PNCP), **não foram localizados** relatórios abertos desagregados da fila de Seguro-Desemprego no `0800 726 0207` nem séries públicas abertas da Central `158` — o que **não** prova inexistência universal de relatórios em outras bases.
+
+| Fonte / Recorte | O que Mede | Dados / Estado Documentado | Limite de Comparabilidade |
+| :--- | :--- | :--- | :--- |
+| **PDET (`F23`)** | Benefício (requerentes, segurados, parcelas) | Índice e ficha oficial acessíveis (`G8` se extrair séries). | **Não** mede chamadas do `158` nem da URA Caixa. |
+| **Recursos MTE (`F08`, §152)** | Duração da análise de recursos em **2025** | **113.809 / 479.226 (24%, arred.) > 30 dias**; **SP: 51%**. | Indicador de duração: **não prova isoladamente violação do `art. 49` da `Lei 9.784`** em cada instrução nem mede espera/recontato no `0800`. |
+| **Central `158` (`F08`, item `9.2.6`)** | Prazos e medição da Central `158` e canais do MTE | TCU recomendou estabelecer prazos/medição (`9.2.6`). **Série pública aberta não localizada** nesta busca. | Recorte distinto da URA Caixa (`G8`). |
+| **URA `0800 726 0207` (`F04`, `7.1.8.21`)** | Relatório mensal histórico de chamadas | Previsto no contrato histórico `11/2021`; **equivalente no `07/2026` a confirmar (`G4/G8`)**. | **Sem dados abertos localizados.** |
+
+**Protocolo de Métricas para `G8`:** unidades distintas (`tentativa → chamada → atendimento → episódio pseudonimizado por motivo`); desfechos separados (**saída pré-fila | abandono em fila | queda técnica | encerramento automático | contenção URA | sucesso de consulta | encaminhamento correto | decisão executada**); **FCR** sobre episódios elegíveis com coorte, denominador, horizonte e confirmação de solução; **failure demand** validado por amostra (não CPF repetido); **ping-pong** rastreado pelo mesmo motivo com retorno injustificado e perda de contexto.
+
+---
+
+## 9. As 10 Portas de Fechamento (`G1–G10`) — Insumo Direto para `/grill-me` (Parte C)
+
+> **Princípio `N14`:** todos os pedidos abaixo buscam **o instrumento vigente e o que de fato existir** (sem presumir que o `Contrato 07/2026` repete itens, relatórios ou `SIRCA` do `11/2021`). Se inexistir cláusula/item, solicita-se resposta oficial indicando o instrumento aplicável ou a inexistência.
+
+| Porta | Escopo (LACs) | Meio de Verificação | Evidência Mínima para Fechar |
+| :--- | :--- | :--- | :--- |
+| **`G1`** | Rota pública e retorno da URA (`LAC-01/05`) | Teste de chamada (dia útil, fora de grade, sáb./dom., feriado; consulta geral, erro, silêncio, voz se houver) + LAI | Data/hora (Brasília), teclas/opções, locução transcrita sem dados pessoais, estado, alternativa e desfecho. |
+| **`G2`** | Identidade, fila humana e *once-only* (`LAC-01/02/07`) | Chamada (se houver transbordo) + LAI (diagrama, perfis, tela mascarada) | Campos coletados/validados/transferidos/reexigidos, motivo formal, *fallback*, acessibilidade e *hold* separado. |
+| **`G3`** | Suporte e acessibilidade (`LAC-07/11`) | LAI (contratos voz/Libras, lote/site, *scripts*, mudança/incidentes) + teste `0800 726 2492` / `ICOM` | Matriz por canal (horário, idioma, autonomia, consulta, autenticação, protocolo, encaminhamento) e dono da locução. |
+| **`G4`** | Contrato `07/2026` e transição (`LAC-04/07`) | PNCP / LAI (Proc. `19965.202436/2025-28` + transição **`06/04–15/04/2026`** + `19º aditivo 6059/2021`) | Instrumento assinado, TR, anexos, tabela de itens/unidades, SLA vigente (ou resposta de inexistência) e continuidade ME→MTE. |
+| **`G5`** | Pagamento, conciliação, `SIRCA` e locuções (`LAC-05/10`) | LAI (MTE/Caixa/Dataprev) | Leiautes vigentes, origens/destinos, agendas, rejeições, contingência, ferramenta de demandas atual (ou sucessora do `SIRCA`), 3 casos anonimizados (crédito, recusa, devolução). |
+| **`G6`** | Integração e item `9.1` do TCU (`LAC-08/09`) | TCU / LAI (MTE/Dataprev) | Data de ciência do `AC-1621-24/26-P`, implantação/monitoramento, captura de `S-2299`/`S-2200`/`S-2298`, aditivos e glosas `20/2024`. |
+| **`G7`** | Governança de dados (`LAC-02/06`) | LAI (MTE/Caixa/Dataprev) | Instrumentos de compartilhamento e matriz por finalidade/dado (bancário vs. administrativo, titular/procurador, base, retenção, acesso, incidentes). |
+| **`G8`** | Métricas, recontato, ciclo e `158` (`LAC-03`) | LAI (Caixa/MTE) | Relatórios vigentes (12 meses, se existentes) + série separada do `158`, dicionário, denominadores, amostra de *failure demand* e *ping-pong*. |
+| **`G9`** | SAC, Ouvidoria e transferência (`LAC-12`) | LAI / Consulta normativa | Matriz `canal × demanda × dispositivo (Dec. 13.135 / Res. 4.860) × prazo × protocolo`, histórico/gravações e tempos telefônicos. |
+| **`G10`** | Evidências do cidadão e rito MTE (`LAC-09`) | Coleta pública / teste em ambiente autorizado / LAI | Capturas datadas (requerimento, notificação, recurso, anexos, decisão, judicial), conferência dos 500 caracteres / 1 MB / 10 arquivos / ordem de juntada. |
+
+---
+
+## 11. Referências Bibliográficas e Status de Verificação de Links (`N16`)
+
+Conforme a conferência da §4 da `audit_v2`, as fontes abaixo distinguem **(a) leitura direta confirmada**, **(b) página dinâmica/indexada** e **(c) anexos/íntegras não localizadas**.
+
+### 11.1. Fontes Primárias e Oficiais (`F01–F23`)
+
+| ID | Fonte e URL | Status de Conferência (`audit_v2`, §4) |
+| :--- | :--- | :--- |
+| **F01** | Caixa — [Seguro-Desemprego](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/Paginas/default.aspx) · [FAQ](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/paginas/default.aspx) · [Atendimento](https://www.caixa.gov.br/atendimento/Paginas/default.aspx?tipo=4&uf=DF) · [SIC](https://www.caixa.gov.br/acesso-a-informacao/Paginas/sic.aspx) | **Indexada** (leitor direto não retornou; indexação oficial confirmou FAQ/Atendimento, inclusive redação com "saque"). |
+| **F02** | Gov.br — [Solicitar SD](https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego) · [Cadastrar recurso](https://www.gov.br/pt-br/servicos/cadastrar-recurso-relativo-ao-seguro-desemprego) | **Leitura direta confirmada** (ficha de recurso traz estimativa usual de ~30 dias após notificação). |
+| **F03** | MTE — [Central Alô Trabalho 158](https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2023/marco/central-alo-trabalho-158) | **Leitura direta confirmada**. |
+| **F04** | MTE — [Contrato 11/2021, extrato e PB](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/contratos/pdf/11_2021.pdf) | **Leitura direta confirmada** (extrato p. 6: `05/04/2021–05/04/2026`; PB p. 11: `7.1.8.17–19`). **Anexos I, III, IV e V referenciados — íntegra não localizada no PDF.** |
+| **F05** | MTE — [Contratos 2024 (índice/alterações)](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/contratos/2024) · [PDF 20/2024](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/contratos/pdf/202024completo.pdf) | **Índice lido** (com renegociação e supressão); PDF integral falhou na abertura direta (cópia indexada disponível). |
+| **F06** | DOU — [2º aditivo](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=04%2F05%2F2022&jornal=530&pagina=38#page=1) · [10º aditivo](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=13%2F08%2F2024&jornal=530&pagina=97#page=1) · [pista: 19º aditivo, espelho DOU 20/07/2026](https://juridicoempauta.com.br/materia/1241797-extratos-de-termos-aditivos-centralizadora-nacional-gestao-formal) | **Indexação pública** (PDFs DOU não abriram diretamente no leitor; pista do 19º aditivo a confrontar com o original — `G4`). |
+| **F07** | TCU — [Acórdão 135/2024–Plenário](https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/135/2024/Plen%C3%A1rio) · [Acórdão 1.606/2023–Plenário](https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/1606/2023/Plen%C3%A1rio) | **Página dinâmica / pesquisa** (`TC 013.702/2019-0`, pagamentos jan./2018–jun./2022). |
+| **F08** | TCU — Código **`AC-1621-24/26-P`** · [Pesquisa](https://pesquisa.apps.tcu.gov.br/documento/acordao-completo/%2A/NUMACORDAO%253A1621%2520ANOACORDAO%253A2026/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/0) · [Notícia oficial](https://portal.tcu.gov.br/imprensa/noticias/tribunal-avalia-servico-digital-de-seguro-desemprego-para-trabalhadores-formais) | **Pesquisa dinâmica + conteúdo indexado + notícia oficial lida** (seção 2, reunião 12/09/2025, §152, Fig. 1, apêndice C figs. 11–12, itens `9.1–9.5`). |
+| **F09** | Caixa — [Atendimento em Libras (ICOM)](https://www.caixa.gov.br/atendimento/libras/Paginas/default.aspx) | **Indexada** (abertura direta não retornada; equivalência pendente em `G3`). |
+| **F10** | Planalto — [Lei 14.129/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm) · [Lei 13.460/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm) · [Lei 14.534/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14534.htm) · [Dec. 9.094/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9094.htm) · [Dec. 8.373/2014](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/decreto/d8373.htm) | **Leitura direta confirmada**. |
+| **F11** | [Inventário público de sistemas da Caixa, p. 78](https://www.rj.gov.br/proderj/sites/default/files/arquivos-andamento/CONTRATOS_PART2_VERT.pdf#page=78) | **Não abriu diretamente nesta rodada** (confirma apenas denominação histórica `SISDE`; não sustenta uso atual no `0800`). |
+| **F12** | Planalto — [Decreto 13.135/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm) | **Leitura direta confirmada** (`arts. 1º, 3º, 13–15, 18–25`). |
+| **F13** | Planalto — [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) · [LC 105/2001](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm) | **Leitura direta confirmada**. |
+| **F14** | BCB — [Resolução CMN 4.860/2020](https://bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=4860&tipo=RESOLU%C3%87%C3%83O+CMN) | **Página dinâmica no BCB** (referenciar texto compilado e dispositivos). |
+| **F15** | [Lei 7.998/1990](https://www.planalto.gov.br/ccivil_03/leis/l7998.htm) · [Res. CODEFAT 957/2022 (texto original)](https://portalfat.mte.gov.br/wp-content/uploads/2022/09/Resolucao-no-957-de-21-de-setembro-de-2022.pdf) · [Índice FAT](https://portalfat.mte.gov.br/resolucoes-2/resolucoes-por-assunto/seguro-desemprego/) | **Leitura direta confirmada**. *Texto da Res. 957 é o **original**; alterações devem ser verificadas no índice oficial.* |
+| **F16** | MTE — [Empregador Web](https://sd.maisemprego.trabalho.gov.br/) · [Manual histórico (2014)](https://portalfat.mte.gov.br/wp-content/uploads/2016/03/Manual_usuario_empregador_web_versao_2014.pdf) | **Manual lido**; portal redirecionou para aplicação autenticada. |
+| **F17** | [Decreto 12.764/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12764.htm) · [Portaria MTE 2.130/2026](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/institucional/regimento-interno/portaria-mte-no-2-130-de-2-de-dezembro-de-2026_regimento-interno-das-srtes.pdf) | **Leitura direta confirmada** (`arts. 24–25` do Dec.; `arts. 28, 36, 37 XI, 38` da Portaria). |
+| **F18** | MTE — [8º apostilamento ao Contrato 11/2021](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/contratos/8Termo_de_Apostilamento.pdf) | **Leitura direta confirmada** (tabela de tarifas históricas). |
+| **F19** | MTE — [Contratos 2026](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/pca/2026-1) · PNCP [contratação](https://pncp.gov.br/app/editais/23612685000122/2026/7) · [contrato](https://pncp.gov.br/app/contratos/23612685000122/2026/12) | **Cadastro MTE lido**. **Íntegra do contrato, TR e anexos não localizados/não validados** no PNCP (`G4`). |
+| **F20** | eSocial — [Leiautes S-1.3, NT 07/2026](https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-07-2026-rev-20-10-2026) | **Leitura direta confirmada** (`S-2299`, `S-2200`, `S-2298`). |
+| **F21** | [Decreto 10.046/2019](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d10046.htm) · STF [ADI 6.649](https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=6649) | `Dec. 10.046` lido; página dinâmica do STF não retornou texto diretamente (julgado com `ADPF 695`). |
+| **F22** | Planalto — [Lei 9.784/1999](https://www.planalto.gov.br/ccivil_03/leis/l9784.htm) (`art. 49`) | **Leitura direta confirmada**. |
+| **F23** | MTE — [PDET](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/seguro-desemprego) · [Ficha oficial](https://www.gov.br/pt-br/servicos/acessar-estatisticas-do-seguro-desemprego) | **Leitura direta confirmada** (estatísticas do benefício, não do `158` nem da URA). |
+
+### 11.2. Referencial Metodológico (`[ESTUDO EMPÍRICO / ACADÊMICO SECUNDÁRIO]`)
+
+* **SHOSTACK, G. L.** (1984). Designing Services That Deliver. *Harvard Business Review*, 62(1), 133–139.
+* **BITNER, M. J.; OSTROM, A. L.; MORGAN, F. N.** (2008). Service Blueprinting: A Practical Technique for Service Innovation. *California Management Review*, 50(3), 66–94.
 ## 1. Resumo Executivo e Contexto Institucional
 
 O telefone **`0800 726 0207` (Atendimento CAIXA Cidadão)** **não concentra todo o ciclo de vida do Seguro-Desemprego**. A Caixa o associa à orientação e consulta de parcelas e pagamentos `[EVIDÊNCIA DOCUMENTAL PRIMÁRIA — F01]`, enquanto requerimento, acompanhamento administrativo, contestação e recurso tramitam pelos canais do **Ministério do Trabalho e Emprego (MTE)** e rede associada (**Carteira de Trabalho Digital**, **Portal Emprega Brasil**, **Central Alô Trabalho 158**, **SINE**, **SRTEs/GRTEs/ARTEs**) `[EVIDÊNCIA DOCUMENTAL PRIMÁRIA — F02, F03, F17]`.
@@ -245,132 +374,3 @@ Disponibilização para Saque / Crédito
 
 ---
 
-## 7. Quadro Normativo, Contratual, Regime de Dados e TCU
-
-### 7.1. Quadro Normativo e Incidência do `Decreto 13.135/2026` (`N11`)
-
-| Ato Normativo | Dispositivo e Aplicação Exata | Fonte |
-| :--- | :--- | :--- |
-| **Constituição / Lei 7.998/1990** | `CF art. 7º, II`; `Lei 7.998`: elegibilidade/suspensão/cancelamento (`arts. 3º, 7º, 8º`) e pagamento por bancos oficiais/postos credenciados (`art. 15`). | `F15` |
-| **Res. CODEFAT 957/2022** *(texto original; ver índice FAT)* | `arts. 7º, 34` (judicial/sucessores); `8º` (notificação/anuência); `12, I e § ún.` (emissão/intervalo); `20` (ordem de contingência); `21 e § 2º` (67 dias / reemissão 2 anos); `22` (suspensão); `23` (cancelamento); `24` (defesa 30d); `27 e § 4º` (recurso 120d); `28, § 2º` (novo recurso 30d); `29` (procedência); `30` (contagem); `35` (elegibilidade formal); `41` (janela 7–120d); `64, § 1º` (Caixa agente pagador); `65, §§ 1º e 3º` (DSD semanal/devolução); `66` (remuneração). *(`Res. 1.031/2025` versa sobre resgatado.)* | `F15` |
-| **Decreto 12.764/2025** | Regimental do MTE: Anexo I, **`arts. 24 e 25`** (Secretaria de Proteção ao Trabalhador e **Departamento de Gestão de Benefícios**, supervisão/execução e articulação com SINE). | `F17` |
-| **Portaria MTE 2.130/2026** | Regimento Interno das SRTEs (`02/12/2026`): **`arts. 28 e 36`** (Setores de Benefícios SRTE/GRTE); **`art. 37, XI`** (ARTEs: cadastrar/analisar recursos, sem replicar credenciamento); **`art. 38`** (autoridade SRTE). | `F17` |
-| **Lei 14.129/2021 / 14.534/2023 / Dec. 9.094/2017 / Dec. 8.373/2014** | Governo Digital (`art. 2º, II`; `art. 3º, IX–XIV` — inciso XIII veda nova prova de fato já comprovado); CPF suficiente (`14.534/2023`); simplificação (`9.094/2017`); eSocial (`8.373/2014`). | `F10` |
-| **Lei 13.460/2017** | **`arts. 4º, 5º e 7º`** (Carta de Serviços, etapas, canais, prazos estimados e andamento). *(`art. 10-A` trata de CPF, **não** de prazos de Carta de Serviços.)* | `F10` |
-| **Lei 9.784/1999** | **`art. 49`**: decisão em até **30 dias** após o fim da instrução, prorrogáveis por igual período com motivação expressa. | `F22` |
-| **Res. CMN 4.860/2020** | Ouvidorias bancárias: demandas não solucionadas pelos canais primários; prazo geral de até **10 dias úteis** (ressalvada prorrogação). | `F14` |
-| **LGPD / LC 105/2001 / Dec. 10.046/2019** | `LGPD`: papéis funcionais (`arts. 5º, 6º, 23–26, 37, 39, 41, 48`); `LC 105/2001, art. 1º` (operações financeiras vs. dados administrativos); `Dec. 10.046/2019` interpretado conforme `STF ADI 6.649 / ADPF 695` (finalidade, compatibilidade, necessidade, salvaguardas). **Matriz por operação e dado pendente em `G7`.** | `F13, F21` |
-
-#### Quadro de Incidência Condicional do `Decreto nº 13.135/2026` (DOU 13/10/2026; revoga `Dec. 11.034/2022` — `N11`)
-
-> **Condição prévia (`arts. 1º e 3º`):** as regras abaixo aplicam-se **apenas se e onde a demanda for enquadrada como relação de consumo / SAC**. Não se imputam automaticamente ao `0800 726 0207` (`G9`).
-
-| Dispositivo | Meio / Objeto | Regra Prevista (se enquadrado) |
-| :--- | :--- | :--- |
-| **`art. 13`** | Canais **eletrônicos** de comunicação | Limite de níveis dos canais eletrônicos *(não é limite automático da árvore DTMF sem checar `art. 3º`)*. |
-| **`art. 14, § 1º`** | Atendimento **humano** | Disponibilidade mínima das **8h às 20h, 7 dias por semana**. |
-| **`art. 15`** | Acesso humano **telefônico** | Tempos de **20 s** (≥80% das demandas atendidas) e **300 s** (restantes), nas condições do artigo. |
-| **`arts. 18–19`** | Registro e rastreabilidade | Histórico, protocolo e retenção de gravações. |
-| **`art. 21`** | Resposta à demanda **não urgente** | Prazo geral de **7 dias corridos** *(distinto de tempo de espera em linha)*. |
-
-### 7.2. Comparativo Contratual e Janela de Transição (`N15`)
-
-| Instrumento | Vigência / Corte Documental | Processo / Referência | Escopo Comprovado | Tarifas / Parâmetros | Pendência (`G4/G6`) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Contrato 11/2021** (União/ME → MTE – Caixa) + **8º Apost.** | **Histórico:** **`05/04/2021 a 05/04/2026`** *(extrato p. 6 do PDF `F04`)* | `PB 11/2021` (`7.1.8.17–21`, `7.1.22–23`, `18.9–18.13`) | Pagamentos; URA exclusivamente eletrônica (`7.1.8.20`); relatório mensal (`7.1.8.21`); `SIRCA` (`7.1.22`). | Agência `R$ 12,40`; Conta `R$ 1,88`; Canais eletr. `R$ 4,89`; TED `R$ 2,54`; Poupança digital `R$ 2,53`; **URA `R$ 0,53 → R$ 0,71`** (`F18`). | Ato de transição ME→MTE e cobertura da **janela `06/04–15/04/2026`**. |
-| **Janela documental aparente** | **`06/04/2026 a 15/04/2026`** | Entre `F04` (fim `05/04`) e `F19` (início `16/04`) | **Nenhuma prova de interrupção ou execução sem cobertura.** | — | Solicitar prorrogação/continuidade/base jurídica (`G4`). |
-| **Contrato 07/2026** (MTE – Caixa) | **Vigente:** **`16/04/2026 a 16/04/2031`** (`F19`) | Proc. `19965.202436/2025-28` | Operacionalização de pagamentos. Valor global estimado: `R$ 383.325.207,75`. | **Não confirmados** nos registros acessíveis. | Íntegra, TR, anexos, tabela, SLA, LGPD (`G4`). |
-| **Contrato 20/2024** (MTE – Dataprev) | **Vigente:** **`06/09/2024 a 06/09/2027`** (`F05`) | Proc. `19958.203556/2024-51` *(cadastro lista renegociação e supressão)* | Escopo amplo TIC (`SD Transacional` e `Base de Gestão`). | Parâmetros contratuais (`CAT02`, disponibilidade `98%`, limiar de `2 h` para glosa ≠ prazo ao cidadão). | Cotejo dos termos de renegociação/supressão e glosas (`G6`). |
-| **Contrato 6059/2021** (Caixa – Plansul) | **Amplo multissítio** (`2º` em 2022; `10º` em 2024; pista **19º aditivo 20/07/2026** — `F06`) | Pregão `130/5688-2021`; Proc. `5688.01.0416.0/2021` | Telesserviços gerais à Caixa. | Não comprova fila SD nem metas em dez./2026. | Lote/site, carteira SD, vigência e aditivo 19º (`G3–G4`). |
-
----
-
-## 8. Fail Points, Evidências Quantitativas e Métricas (`N01`, `N03`, `N09`, `N13`)
-
-### 8.1. Catálogo Final de Fail Points
-
-* **`FP-01a` (Dupla entrada de desligamento — `N01, N03`):** `[Observado pelo TCU — reunião 12/09/2025, AC-1621-24/26-P, 2.1.1 e 9.1; permanência em dez./2026 a confirmar em G6]` empregador obrigado a informar desligamento (`S-2299`) no `eSocial` e no `Empregador Web`.
-* **`FP-01b` (Dependência do número do requerimento):** `[Observado pelo TCU — F08 Fig. 1; permanência a confirmar em G10]` trabalhador depende da chave emitida pelo empregador.
-* **`FP-01c` (Latência de eventos — `N03`):** `[Observado pelo TCU — permanência a confirmar em G6]` atraso no processamento de eventos (ex.: **nova admissão `S-2200`**, distinta de **reintegração `S-2298`** e **desligamento `S-2299`**).
-* **`FP-01d` (Status exibido vs. crédito):** `[Observado pelo TCU no digital; causalidade técnica não atribuída à Caixa sem prova — G5/G6]`.
-* **`FP-02` (Acessibilidade — canais separados):** `[Primária: existência F01, F09; Hipótese: equivalência funcional — G3]`.
-* **`FP-03` (Navegação URA):** `[HIPÓTESE ANALÍTICA / PONTO EM ABERTO — G1]`.
-* **`FP-04` (Identificação/prova/autenticação):** `[HIPÓTESE ANALÍTICA / PONTO EM ABERTO — G1/G2]`.
-* **`FP-05a` (Opacidade eventual da locução da URA):** `[HIPÓTESE ANALÍTICA / PONTO EM ABERTO — G1/G5]`.
-* **`FP-05b` (Fricções digitais do MTE — `N01, N09`):** `[Observado pelo TCU — AC-1621-24/26-P, seção 2, apêndice C figs. 11–12 e itens 9.2.1–3, 9.2.7; permanência em dez./2026 a confirmar em G10]` motivos agrupados, orientação insuficiente, fragmentação, **obrigação de protocolar antes de permitir a juntada completa**, **500 caracteres**, **até 10 arquivos de 1 MB (10 MB no total)** e demora de análise.
-* **`FP-06` (Fila/indisponibilidade humana — condicional):** `[HIPÓTESE ANALÍTICA / PONTO EM ABERTO — G1/G2/G3]`.
-* **`FP-07a` (*Once-only* — desligamento duplicado):** `[Observado pelo TCU — itens 2.1.1 e 9.1, determinação 180 dias; sem afirmar vencimento sem data de ciência — G6]`.
-* **`FP-07b` (Repetição de dados no telefone — condicional):** `[HIPÓTESE — causas concorrentes em G2]`.
-* **`FP-07c` (Espera em mudo / *hold* — condicional):** `[HIPÓTESE — G2]`.
-* **`FP-08` (Risco de *ping-pong*):** `[Primária: competências divididas F01–F03; Hipótese: circularidade e perda de contexto — G8]`.
-
-### 8.2. Evidências Quantitativas e Delimitação de Busca (`N13`)
-
-Na busca documental realizada até **23/12/2026** (portais Caixa, MTE, Gov.br, PDET, TCU e PNCP), **não foram localizados** relatórios abertos desagregados da fila de Seguro-Desemprego no `0800 726 0207` nem séries públicas abertas da Central `158` — o que **não** prova inexistência universal de relatórios em outras bases.
-
-| Fonte / Recorte | O que Mede | Dados / Estado Documentado | Limite de Comparabilidade |
-| :--- | :--- | :--- | :--- |
-| **PDET (`F23`)** | Benefício (requerentes, segurados, parcelas) | Índice e ficha oficial acessíveis (`G8` se extrair séries). | **Não** mede chamadas do `158` nem da URA Caixa. |
-| **Recursos MTE (`F08`, §152)** | Duração da análise de recursos em **2025** | **113.809 / 479.226 (24%, arred.) > 30 dias**; **SP: 51%**. | Indicador de duração: **não prova isoladamente violação do `art. 49` da `Lei 9.784`** em cada instrução nem mede espera/recontato no `0800`. |
-| **Central `158` (`F08`, item `9.2.6`)** | Prazos e medição da Central `158` e canais do MTE | TCU recomendou estabelecer prazos/medição (`9.2.6`). **Série pública aberta não localizada** nesta busca. | Recorte distinto da URA Caixa (`G8`). |
-| **URA `0800 726 0207` (`F04`, `7.1.8.21`)** | Relatório mensal histórico de chamadas | Previsto no contrato histórico `11/2021`; **equivalente no `07/2026` a confirmar (`G4/G8`)**. | **Sem dados abertos localizados.** |
-
-**Protocolo de Métricas para `G8`:** unidades distintas (`tentativa → chamada → atendimento → episódio pseudonimizado por motivo`); desfechos separados (**saída pré-fila | abandono em fila | queda técnica | encerramento automático | contenção URA | sucesso de consulta | encaminhamento correto | decisão executada**); **FCR** sobre episódios elegíveis com coorte, denominador, horizonte e confirmação de solução; **failure demand** validado por amostra (não CPF repetido); **ping-pong** rastreado pelo mesmo motivo com retorno injustificado e perda de contexto.
-
----
-
-## 9. As 10 Portas de Fechamento (`G1–G10`) — Insumo Direto para `/grill-me` (Parte C)
-
-> **Princípio `N14`:** todos os pedidos abaixo buscam **o instrumento vigente e o que de fato existir** (sem presumir que o `Contrato 07/2026` repete itens, relatórios ou `SIRCA` do `11/2021`). Se inexistir cláusula/item, solicita-se resposta oficial indicando o instrumento aplicável ou a inexistência.
-
-| Porta | Escopo (LACs) | Meio de Verificação | Evidência Mínima para Fechar |
-| :--- | :--- | :--- | :--- |
-| **`G1`** | Rota pública e retorno da URA (`LAC-01/05`) | Teste de chamada (dia útil, fora de grade, sáb./dom., feriado; consulta geral, erro, silêncio, voz se houver) + LAI | Data/hora (Brasília), teclas/opções, locução transcrita sem dados pessoais, estado, alternativa e desfecho. |
-| **`G2`** | Identidade, fila humana e *once-only* (`LAC-01/02/07`) | Chamada (se houver transbordo) + LAI (diagrama, perfis, tela mascarada) | Campos coletados/validados/transferidos/reexigidos, motivo formal, *fallback*, acessibilidade e *hold* separado. |
-| **`G3`** | Suporte e acessibilidade (`LAC-07/11`) | LAI (contratos voz/Libras, lote/site, *scripts*, mudança/incidentes) + teste `0800 726 2492` / `ICOM` | Matriz por canal (horário, idioma, autonomia, consulta, autenticação, protocolo, encaminhamento) e dono da locução. |
-| **`G4`** | Contrato `07/2026` e transição (`LAC-04/07`) | PNCP / LAI (Proc. `19965.202436/2025-28` + transição **`06/04–15/04/2026`** + `19º aditivo 6059/2021`) | Instrumento assinado, TR, anexos, tabela de itens/unidades, SLA vigente (ou resposta de inexistência) e continuidade ME→MTE. |
-| **`G5`** | Pagamento, conciliação, `SIRCA` e locuções (`LAC-05/10`) | LAI (MTE/Caixa/Dataprev) | Leiautes vigentes, origens/destinos, agendas, rejeições, contingência, ferramenta de demandas atual (ou sucessora do `SIRCA`), 3 casos anonimizados (crédito, recusa, devolução). |
-| **`G6`** | Integração e item `9.1` do TCU (`LAC-08/09`) | TCU / LAI (MTE/Dataprev) | Data de ciência do `AC-1621-24/26-P`, implantação/monitoramento, captura de `S-2299`/`S-2200`/`S-2298`, aditivos e glosas `20/2024`. |
-| **`G7`** | Governança de dados (`LAC-02/06`) | LAI (MTE/Caixa/Dataprev) | Instrumentos de compartilhamento e matriz por finalidade/dado (bancário vs. administrativo, titular/procurador, base, retenção, acesso, incidentes). |
-| **`G8`** | Métricas, recontato, ciclo e `158` (`LAC-03`) | LAI (Caixa/MTE) | Relatórios vigentes (12 meses, se existentes) + série separada do `158`, dicionário, denominadores, amostra de *failure demand* e *ping-pong*. |
-| **`G9`** | SAC, Ouvidoria e transferência (`LAC-12`) | LAI / Consulta normativa | Matriz `canal × demanda × dispositivo (Dec. 13.135 / Res. 4.860) × prazo × protocolo`, histórico/gravações e tempos telefônicos. |
-| **`G10`** | Evidências do cidadão e rito MTE (`LAC-09`) | Coleta pública / teste em ambiente autorizado / LAI | Capturas datadas (requerimento, notificação, recurso, anexos, decisão, judicial), conferência dos 500 caracteres / 1 MB / 10 arquivos / ordem de juntada. |
-
----
-
-## 11. Referências Bibliográficas e Status de Verificação de Links (`N16`)
-
-Conforme a conferência da §4 da `audit_v2`, as fontes abaixo distinguem **(a) leitura direta confirmada**, **(b) página dinâmica/indexada** e **(c) anexos/íntegras não localizadas**.
-
-### 11.1. Fontes Primárias e Oficiais (`F01–F23`)
-
-| ID | Fonte e URL | Status de Conferência (`audit_v2`, §4) |
-| :--- | :--- | :--- |
-| **F01** | Caixa — [Seguro-Desemprego](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/Paginas/default.aspx) · [FAQ](https://www.caixa.gov.br/beneficios-trabalhador/seguro-desemprego/perguntas-frequentes/paginas/default.aspx) · [Atendimento](https://www.caixa.gov.br/atendimento/Paginas/default.aspx?tipo=4&uf=DF) · [SIC](https://www.caixa.gov.br/acesso-a-informacao/Paginas/sic.aspx) | **Indexada** (leitor direto não retornou; indexação oficial confirmou FAQ/Atendimento, inclusive redação com "saque"). |
-| **F02** | Gov.br — [Solicitar SD](https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego) · [Cadastrar recurso](https://www.gov.br/pt-br/servicos/cadastrar-recurso-relativo-ao-seguro-desemprego) | **Leitura direta confirmada** (ficha de recurso traz estimativa usual de ~30 dias após notificação). |
-| **F03** | MTE — [Central Alô Trabalho 158](https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2023/marco/central-alo-trabalho-158) | **Leitura direta confirmada**. |
-| **F04** | MTE — [Contrato 11/2021, extrato e PB](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/contratos/pdf/11_2021.pdf) | **Leitura direta confirmada** (extrato p. 6: `05/04/2021–05/04/2026`; PB p. 11: `7.1.8.17–19`). **Anexos I, III, IV e V referenciados — íntegra não localizada no PDF.** |
-| **F05** | MTE — [Contratos 2024 (índice/alterações)](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/contratos/2024) · [PDF 20/2024](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/contratos/pdf/202024completo.pdf) | **Índice lido** (com renegociação e supressão); PDF integral falhou na abertura direta (cópia indexada disponível). |
-| **F06** | DOU — [2º aditivo](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=04%2F05%2F2022&jornal=530&pagina=38#page=1) · [10º aditivo](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=13%2F08%2F2024&jornal=530&pagina=97#page=1) · [pista: 19º aditivo, espelho DOU 20/07/2026](https://juridicoempauta.com.br/materia/1241797-extratos-de-termos-aditivos-centralizadora-nacional-gestao-formal) | **Indexação pública** (PDFs DOU não abriram diretamente no leitor; pista do 19º aditivo a confrontar com o original — `G4`). |
-| **F07** | TCU — [Acórdão 135/2024–Plenário](https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/135/2024/Plen%C3%A1rio) · [Acórdão 1.606/2023–Plenário](https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/1606/2023/Plen%C3%A1rio) | **Página dinâmica / pesquisa** (`TC 013.702/2019-0`, pagamentos jan./2018–jun./2022). |
-| **F08** | TCU — Código **`AC-1621-24/26-P`** · [Pesquisa](https://pesquisa.apps.tcu.gov.br/documento/acordao-completo/%2A/NUMACORDAO%253A1621%2520ANOACORDAO%253A2026/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/0) · [Notícia oficial](https://portal.tcu.gov.br/imprensa/noticias/tribunal-avalia-servico-digital-de-seguro-desemprego-para-trabalhadores-formais) | **Pesquisa dinâmica + conteúdo indexado + notícia oficial lida** (seção 2, reunião 12/09/2025, §152, Fig. 1, apêndice C figs. 11–12, itens `9.1–9.5`). |
-| **F09** | Caixa — [Atendimento em Libras (ICOM)](https://www.caixa.gov.br/atendimento/libras/Paginas/default.aspx) | **Indexada** (abertura direta não retornada; equivalência pendente em `G3`). |
-| **F10** | Planalto — [Lei 14.129/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm) · [Lei 13.460/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm) · [Lei 14.534/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14534.htm) · [Dec. 9.094/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9094.htm) · [Dec. 8.373/2014](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/decreto/d8373.htm) | **Leitura direta confirmada**. |
-| **F11** | [Inventário público de sistemas da Caixa, p. 78](https://www.rj.gov.br/proderj/sites/default/files/arquivos-andamento/CONTRATOS_PART2_VERT.pdf#page=78) | **Não abriu diretamente nesta rodada** (confirma apenas denominação histórica `SISDE`; não sustenta uso atual no `0800`). |
-| **F12** | Planalto — [Decreto 13.135/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm) | **Leitura direta confirmada** (`arts. 1º, 3º, 13–15, 18–25`). |
-| **F13** | Planalto — [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) · [LC 105/2001](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm) | **Leitura direta confirmada**. |
-| **F14** | BCB — [Resolução CMN 4.860/2020](https://bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=4860&tipo=RESOLU%C3%87%C3%83O+CMN) | **Página dinâmica no BCB** (referenciar texto compilado e dispositivos). |
-| **F15** | [Lei 7.998/1990](https://www.planalto.gov.br/ccivil_03/leis/l7998.htm) · [Res. CODEFAT 957/2022 (texto original)](https://portalfat.mte.gov.br/wp-content/uploads/2022/09/Resolucao-no-957-de-21-de-setembro-de-2022.pdf) · [Índice FAT](https://portalfat.mte.gov.br/resolucoes-2/resolucoes-por-assunto/seguro-desemprego/) | **Leitura direta confirmada**. *Texto da Res. 957 é o **original**; alterações devem ser verificadas no índice oficial.* |
-| **F16** | MTE — [Empregador Web](https://sd.maisemprego.trabalho.gov.br/) · [Manual histórico (2014)](https://portalfat.mte.gov.br/wp-content/uploads/2016/03/Manual_usuario_empregador_web_versao_2014.pdf) | **Manual lido**; portal redirecionou para aplicação autenticada. |
-| **F17** | [Decreto 12.764/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12764.htm) · [Portaria MTE 2.130/2026](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/institucional/regimento-interno/portaria-mte-no-2-130-de-2-de-dezembro-de-2026_regimento-interno-das-srtes.pdf) | **Leitura direta confirmada** (`arts. 24–25` do Dec.; `arts. 28, 36, 37 XI, 38` da Portaria). |
-| **F18** | MTE — [8º apostilamento ao Contrato 11/2021](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/contratos/8Termo_de_Apostilamento.pdf) | **Leitura direta confirmada** (tabela de tarifas históricas). |
-| **F19** | MTE — [Contratos 2026](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/licitacoes-e-contratos/pca/2026-1) · PNCP [contratação](https://pncp.gov.br/app/editais/23612685000122/2026/7) · [contrato](https://pncp.gov.br/app/contratos/23612685000122/2026/12) | **Cadastro MTE lido**. **Íntegra do contrato, TR e anexos não localizados/não validados** no PNCP (`G4`). |
-| **F20** | eSocial — [Leiautes S-1.3, NT 07/2026](https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-07-2026-rev-20-10-2026) | **Leitura direta confirmada** (`S-2299`, `S-2200`, `S-2298`). |
-| **F21** | [Decreto 10.046/2019](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d10046.htm) · STF [ADI 6.649](https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=6649) | `Dec. 10.046` lido; página dinâmica do STF não retornou texto diretamente (julgado com `ADPF 695`). |
-| **F22** | Planalto — [Lei 9.784/1999](https://www.planalto.gov.br/ccivil_03/leis/l9784.htm) (`art. 49`) | **Leitura direta confirmada**. |
-| **F23** | MTE — [PDET](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/seguro-desemprego) · [Ficha oficial](https://www.gov.br/pt-br/servicos/acessar-estatisticas-do-seguro-desemprego) | **Leitura direta confirmada** (estatísticas do benefício, não do `158` nem da URA). |
-
-### 11.2. Referencial Metodológico (`[ESTUDO EMPÍRICO / ACADÊMICO SECUNDÁRIO]`)
-
-* **SHOSTACK, G. L.** (1984). Designing Services That Deliver. *Harvard Business Review*, 62(1), 133–139.
-* **BITNER, M. J.; OSTROM, A. L.; MORGAN, F. N.** (2008). Service Blueprinting: A Practical Technique for Service Innovation. *California Management Review*, 50(3), 66–94.
