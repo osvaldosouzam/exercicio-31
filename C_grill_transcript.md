@@ -18,9 +18,7 @@ Qual recorte de etapas você decide adotar no `C_blueprint_asis.md`?
 4. Outro recorte (explique qual).
 
 **Resposta (Usuário):**
-1
-
-*(Decisão registrada: 8 etapas completas — `E1` Gatilho Pré-Chamada, `E2` Descoberta e Discagem, `E3` Recepção e Navegação na URA, `E4` Identificação, Prova e Autenticação, `E5` Entrega da Resposta Automatizada, `E6` Transbordo e Fila Humana [condicional], `E7` Interação com Atendimento Humano [condicional], `E8` Desfechos e Trilhas Externas.)*
+Opção 1 — Adotar as 8 etapas completas (`E1–E8` do `v3`), porque a jornada do cidadão começa no gatilho pré-chamada (em casa, diante de atraso ou erro nos apps) e vai até os desfechos e encaminhamentos externos, evitando a visão restrita apenas ao atendimento telefônico.
 
 ---
 
@@ -37,9 +35,7 @@ Onde você decide traçar a Linha de Visibilidade?
 3. Outra regra de corte (qual?).
 
 **Resposta (Usuário):**
-1
-
-*(Decisão registrada: Linha de Visibilidade estritamente perceptual — auditiva/visual. Acima: interfaces/telas dos apps em `E1`, menus audíveis e locuções da URA, voz do intérprete ICOM e voz do atendente condicional. Abaixo: lógica IVR/ASR, tradução de códigos, consultas a bases Caixa/MTE/Dataprev, roteamento PABX/ACD/CTI e CRM.)*
+Opção 1 — Traçar a Linha de Visibilidade de forma estritamente perceptual (auditiva/visual). Acima dela ficam apenas interfaces, telas, locuções e vozes percebidas diretamente pelo cidadão; abaixo ficam toda a lógica IVR/ASR, tradução de códigos, consultas a bases Caixa/MTE/Dataprev, roteamento PABX/ACD/CTI e CRM.
 
 ---
 
@@ -58,9 +54,7 @@ Como você decide representá-los no `C_blueprint_asis.md`?
 3. **Tratar `E6–E7`, Plansul e `SISDE/SIISO` como parte normal da operação**, deixando as ressalvas apenas em uma nota de rodapé.
 
 **Resposta (Usuário):**
-1
-
-*(Decisão registrada: manter `E6–E7`, `SISDE/SIISO`, `Plansul 6059/2021` e cláusulas não publicadas do `Contrato nº 07/2026` com selo explícito `[CONDICIONAL / EM ABERTO]`, separando evidência documental `F01–F23` de hipóteses pendentes `G1–G4`.)*
+Opção 1 — Manter `E6–E7`, `SISDE/SIISO`, `Plansul 6059/2021` e cláusulas não publicadas do `Contrato nº 07/2026` na matriz com selo explícito `[CONDICIONAL / EM ABERTO]`, pois assim preservamos rigor documental sem esconder lacunas operacionais relevantes (`G1–G4`).
 
 ---
 
@@ -78,9 +72,7 @@ O que entra explicitamente no `C_blueprint_asis.md`?
 3. **Focar exclusivamente no `0800 726 0207`**, deixando acessibilidade, SAC, Ouvidoria e MTE fora da matriz.
 
 **Resposta (Usuário):**
-1
-
-*(Decisão registrada: todas as três camadas incluídas explicitamente — acessibilidade `0800 726 2492` + `ICOM Libras` em `E2`; segunda instância bancária `SAC CAIXA` + `Ouvidoria da Caixa` e trilha administrativa `MTE / 158 / CTPS Digital / Portal Emprega Brasil / SINE / SRTE / Setores de Benefícios / ARTE` em `E8` como opções publicadas.)*
+Opção 1 — Incluir todas as três camadas no Blueprint como opções publicadas: acessibilidade (`0800 726 2492` e `ICOM Libras`) em `E2`, segunda instância bancária (`SAC CAIXA` e `Ouvidoria da Caixa`) e trilha administrativa (`MTE / 158 / CTPS Digital / Portal Emprega Brasil / SINE / SRTE / Setores de Benefícios / ARTE`) em `E8`, refletindo os canais reais disponíveis ao trabalhador.
 
 ---
 
@@ -97,9 +89,7 @@ Como você decide incluir essas trilhas no `C_blueprint_asis.md`?
 3. **Não detalhar nenhuma trilha paralela** — apenas mencionar "fluxos de retaguarda Caixa ↔ MTE ↔ Dataprev" em uma única célula de `E8`.
 
 **Resposta (Usuário):**
-1
-
-*(Decisão registrada: incluir Trilha A — Pagamento, Retornos `7.1.8.17–19` em direções corrigidas e devolução ao FAT — e Trilha B — Defesa e Recurso Administrativo no MTE — como subseções acopladas ao Blueprint principal.)*
+Opção 1 — Incluir as duas trilhas paralelas como subseções acopladas ao Blueprint principal: a Trilha A (Pagamento, retornos `7.1.8.17–19` em direções corrigidas e devolução ao `FAT`) e a Trilha B (Defesa e Recurso Administrativo no `MTE`), porque ambas explicam o estado que o cidadão consulta mesmo rodando fora da chamada.
 
 ---
 
@@ -126,9 +116,7 @@ Como você decide destacar os *fail points* na matriz do `C_blueprint_asis.md` e
 3. **Consolidar todos em apenas 3 grandes categorias** (entrada/URA, integração de dados e encaminhamento interinstitucional), sem IDs `FP-XX`.
 
 **Resposta (Usuário):**
-1
-
-*(Decisão registrada: todos os `FP-01` a `FP-08` na linha dedicada da matriz, com separação visual entre `[OBSERVADO TCU — permanência a confirmar]` e `[HIPÓTESE / PENDENTE G1–G10]`, destacando os principais gargalos no diagrama.)*
+Opção 1 — Listar todos os *fail points* (`FP-01` a `FP-08`) na linha dedicada da matriz, separando visualmente `[OBSERVADO TCU — permanência a confirmar]` de `[HIPÓTESE / PENDENTE G1–G10]`, e destacar os principais gargalos (`FP-01a`, `FP-05a`, `FP-06`, `FP-07`, `FP-08`) no diagrama para dar visibilidade às falhas sem confundir evidência e hipótese.
 
 ---
 
@@ -143,9 +131,7 @@ Qual formato você decide usar em `D_diagrama_asis.md`?
 3. **Apenas um `flowchart TD` simples**, focado só no caminho do cidadão (`E1–E8`) sem *subgraphs* de camada.
 
 **Resposta (Usuário):**
-2
-
-*(Decisão registrada: dois diagramas Mermaid em `D_diagrama_asis.md` — um `flowchart LR` da jornada `E1–E8` com *fail points* e um `sequenceDiagram` dos *handoffs* entre Cidadão, URA, Caixa, MTE e Dataprev com as direções corrigidas da Trilha A.)*
+Opção 2 — Usar dois diagramas Mermaid separados em `D_diagrama_asis.md`: um `flowchart LR` da jornada `E1–E8` com *fail points* e um `sequenceDiagram` dos *handoffs* entre Cidadão, URA, Caixa, MTE e Dataprev (incluindo as direções corrigidas da Trilha A), pois separar a jornada do fluxo de troca de arquivos deixa ambos mais legíveis.
 
 ---
 
@@ -157,6 +143,4 @@ Para manter a consistência nominal total entre o Blueprint e este transcript, q
 2. **Enxugar a camada de Suporte**, mantendo apenas `CODEFAT`, `FAT`, `Contrato nº 20/2024` e `SIRCA` (removendo `DPO`/`ANPD`, `Res. CMN 4.860/2020` e `Dec. 13.135/2026` do Blueprint).
 
 **Resposta (Usuário):**
-1
-
-*(Decisão registrada: conjunto completo da `v3` incluído na camada **Processos de Suporte** — `CODEFAT`, `FAT`, `Dec. 12.764/2025`, `Contrato nº 20/2024` `MTE–Dataprev`, `Lei 14.534/2023`, `LGPD` com `DPO` e `ANPD`, `LC 105/2001`, meio `SIRCA`, `Res. CMN 4.860/2020`, `Dec. 13.135/2026` e `TCU`. Sessão `/grill-me` encerrada com 8 rodadas reais.)*
+Opção 1 — Incluir o conjunto completo da `v3` na camada **Processos de Suporte** (`CODEFAT`, `FAT`, `Dec. 12.764/2025`, `Contrato nº 20/2024` `MTE–Dataprev`, `Lei 14.534/2023`, `LGPD` com `DPO` e `ANPD`, `LC 105/2001`, meio `SIRCA`, `Res. CMN 4.860/2020`, `Dec. 13.135/2026` e `TCU`), mantendo aderência integral à base documental e à governança do serviço.
